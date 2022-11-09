@@ -1,1 +1,1 @@
-tweet
+`mrmr` : A message like `tweet` in twitter or `toot` in mastodon. Originally planned was to spell is `murmur`. But, word `murmur` is already using as server component to [Mumble](https://wiki.gentoo.org/wiki/Mumble), so I aboted using that.
